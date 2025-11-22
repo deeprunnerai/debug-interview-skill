@@ -1,0 +1,156 @@
+name: debug-interview
+description: Generate intentionally buggy projects for technical interviews with realistic bugs and comprehensive solution guides
+version: 1.0.0
+
+tags:
+  - interviews
+  - debugging
+  - testing
+  - code-generation
+
+capabilities:
+  - Interactive project configuration
+  - Multi-language support (Node.js, Python, Java, Go, React)
+  - Graduated bug difficulty (Junior to Principal level)
+  - AI/ML project templates
+  - Solution guide generation
+  - Realistic error log generation
+
+supported_stacks:
+  backend:
+    - nodejs_express
+    - python_fastapi
+    - python_flask
+    - java_spring_boot
+    - go_gin
+    - ruby_rails
+
+  frontend:
+    - react
+    - vue
+    - angular
+    - nextjs
+
+  ai_ml:
+    - langchain
+    - llamaindex
+    - crewai
+    - openai_api
+    - huggingface
+    - rag_systems
+
+  databases:
+    - postgresql
+    - mongodb
+    - redis
+    - mysql
+    - pinecone
+    - chromadb
+
+project_templates:
+  - name: payment_processor
+    description: Payment service with database and API bugs
+    stacks: [nodejs, python, java]
+    difficulty: [mid, senior]
+
+  - name: user_auth_system
+    description: Authentication microservice with security issues
+    stacks: [nodejs, python, go]
+    difficulty: [junior, mid, senior]
+
+  - name: chat_assistant
+    description: LLM-powered chat with RAG bugs
+    stacks: [langchain, llamaindex]
+    difficulty: [mid, senior, principal]
+
+  - name: data_pipeline
+    description: ETL pipeline with async and concurrency bugs
+    stacks: [python, java, go]
+    difficulty: [senior, principal]
+
+  - name: ecommerce_checkout
+    description: Full-stack checkout flow with integration bugs
+    stacks: [react, nodejs]
+    difficulty: [mid, senior]
+
+  - name: analytics_dashboard
+    description: Real-time dashboard with performance issues
+    stacks: [react, vue]
+    difficulty: [mid, senior]
+
+  - name: microservices_api
+    description: Multiple services with deployment and config bugs
+    stacks: [nodejs, python, go, java]
+    difficulty: [senior, principal]
+
+bug_categories:
+  obvious:
+    - missing_import
+    - typo_in_variable
+    - wrong_env_var_name
+    - missing_await
+    - unclosed_bracket
+    - wrong_port_number
+
+  hidden:
+    - race_condition
+    - memory_leak
+    - connection_pool_exhaustion
+    - n_plus_one_query
+    - incorrect_error_handling
+    - cache_invalidation_issue
+    - async_await_misuse
+
+  design:
+    - missing_rate_limiting
+    - sql_injection_vulnerability
+    - xss_vulnerability
+    - missing_input_validation
+    - poor_error_messages
+    - no_logging
+    - hardcoded_secrets
+
+  performance:
+    - unindexed_queries
+    - blocking_operations
+    - excessive_api_calls
+    - large_payload_issues
+    - inefficient_algorithms
+
+  ai_ml_specific:
+    - prompt_injection
+    - missing_token_limits
+    - poor_context_window_management
+    - incorrect_embedding_dimensions
+    - vector_db_connection_issues
+    - hallucination_not_handled
+
+interview_durations:
+  short: 30  # Junior roles
+  standard: 45  # Mid-level
+  extended: 60  # Senior and above
+
+difficulty_levels:
+  junior:
+    obvious_bugs: 3-4
+    hidden_bugs: 0-1
+    design_issues: 0
+    expected_time: 30
+
+  mid:
+    obvious_bugs: 2-3
+    hidden_bugs: 2-3
+    design_issues: 0-1
+    expected_time: 45
+
+  senior:
+    obvious_bugs: 1-2
+    hidden_bugs: 3-4
+    design_issues: 2-3
+    expected_time: 60
+
+  principal:
+    obvious_bugs: 0-1
+    hidden_bugs: 2-3
+    design_issues: 3-4
+    expected_time: 60

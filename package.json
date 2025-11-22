@@ -1,0 +1,58 @@
+{
+  "name": "debug-interview",
+  "version": "1.0.0",
+  "description": "Generate intentionally buggy technical interview projects with realistic bugs and solution guides",
+  "type": "claude-skill",
+  "author": "DeepRunner AI",
+  "license": "MIT",
+  "keywords": [
+    "interviews",
+    "debugging",
+    "technical-assessment",
+    "code-generation",
+    "ai-interviews"
+  ],
+  "skill": {
+    "name": "debug-interview",
+    "displayName": "Debug Interview Generator",
+    "version": "1.0.0",
+    "compatibility": {
+      "claude": ">=1.0.0"
+    },
+    "capabilities": [
+      "project-generation",
+      "bug-injection",
+      "documentation-generation",
+      "multi-language-support"
+    ],
+    "supportedLanguages": [
+      "javascript",
+      "typescript",
+      "python",
+      "java",
+      "go"
+    ],
+    "supportedFrameworks": [
+      "express",
+      "fastapi",
+      "spring-boot",
+      "react",
+      "langchain"
+    ]
+  },
+  "files": [
+    "SKILL.md",
+    "skill.yaml",
+    "skill.prompt",
+    "README.md",
+    "install.sh",
+    "package.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/debug-interview"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/debug-interview/issues"
+  }
+}
